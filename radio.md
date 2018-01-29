@@ -2,7 +2,7 @@
 
 [redfm](http://www.redfm.gr/)
 
-[rockFM](http://www.rockfm.gr/rockfmlive.html)
+[rockFM](http://www.rockfm.gr/)
 
 [themaradio](http://themaradio.gr)
 
