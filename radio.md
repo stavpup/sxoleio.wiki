@@ -6,3 +6,5 @@
 
 [themaradio](http://themaradio.gr)
 
+[Skai radio](https://www.e-radio.gr/SKAI-Radio-1003-Athens-i103/live)
+
